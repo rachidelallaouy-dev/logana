@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: loganalyzer
+Version: 0.1.0
+Summary: Linux log analysis and threat detection CLI
+Requires-Dist: pandas
+Requires-Dist: reportlab
+Requires-Dist: matplotlib
+Requires-Dist: pytest
+Requires-Dist: seaborn
+Dynamic: requires-dist
+Dynamic: summary

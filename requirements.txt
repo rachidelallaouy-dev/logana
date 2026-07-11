@@ -1,0 +1,6 @@
+pandas
+reportlab
+plotly
+matplotlib
+pytest
+seaborn

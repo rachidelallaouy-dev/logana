@@ -1,0 +1,12 @@
+README.md
+setup.py
+loganalyzer.egg-info/PKG-INFO
+loganalyzer.egg-info/SOURCES.txt
+loganalyzer.egg-info/dependency_links.txt
+loganalyzer.egg-info/entry_points.txt
+loganalyzer.egg-info/requires.txt
+loganalyzer.egg-info/top_level.txt
+tests/__init__.py
+tests/test_bruteforce.py
+tests/test_detector.py
+tests/test_parser.py
